@@ -97,6 +97,14 @@ svg {
     }
 }
 
+.demo-video {
+    width: 100%;
+    max-width: 850px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
 .documentation-container {
     max-width: 1000px;
     margin: 40px auto;
@@ -134,19 +142,4 @@ svg {
     text-align: center;
     font-size: 14px;
     color: #777;
-}
-
-.video-container {
-    position: relative;
-    width: 100%;
-    padding-bottom: 56.25%;
-    margin-top: 20px;
-}
-
-.video-container iframe {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border: none;
-    border-radius: 10px;
 }
