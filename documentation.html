@@ -18,63 +18,38 @@
     <main class="documentation-container">
 
         <h1>World Population by Continent</h1>
+
         <section>
             <h2>Design Process</h2>
 
             <p>
-                My first thought for how to visualize this information was a line chart.
-                I thought that since I was dealing with data throughout the years, the
-                best way to display it would be a line chart. I decided to switch to a
-                bar chart for the final design because I wanted to display differences
-                between continents based on different years. Since I was comparing
-                populations across continents, I felt a bar graph would better display
-                these differences for each selected year.
+                My initial idea was to use a line chart to display population
+                changes over time. I switched to a bar chart because I wanted
+                to compare populations across six continents for different
+                selected years. I added year selection buttons and transitions
+                to make changes easier to follow.
             </p>
 
-            <p>
-                I added buttons that allow users to switch between years and see how
-                populations change over time. I included six continents: Africa, Asia,
-                Europe, North America, South America, and Oceania. I also added
-                transitions to the bars so the changes are easier to follow when
-                selecting a different year.
-            </p>
-
-        <h3>Original Sketch</h3>
-
-        <img
-            src="sketch.png"
-            alt="Original sketch of continent population bar chart"
-            class="documentation-image">
+            <h3>Original Sketch</h3>
+            <img src="sketch.png"
+                 alt="Original sketch"
+                 class="documentation-image">
         </section>
 
         <section>
             <h2>Design Choices</h2>
 
             <p>
-                I wanted to focus on a clean design so the focus would be on the graph.
-                I chose dark blue (#016FCA) for the main chart display and light blue
-                (#3DC6C3) for the hover effect. I feel like both of these colors pair
-                together nicely and go together in a color scheme.
+                I used dark blue (#016FCA) for the bars and light blue
+                (#3DC6C3) for the hover effect. The white chart background
+                helps distinguish the visualization from the page background.
             </p>
 
             <p>
-                I placed the main graph content in its own white div compared to the
-                background color, so it looks like the graph is sitting on its own page.
-                I think that this gives it a nice effect to really highlight the main
-                content.
-            </p>
-
-            <p>
-                When you hover over a continent's bar for a specific year, it highlights
-                and displays the actual count, so users know the exact number instead
-                of having to estimate it using the graph axis.
-            </p>
-
-            <p>
-                The buttons were styled with a radius to round the corners and give
-                a clean, modern effect while still allowing users to switch through
-                years. I also included a short animation when switching years so users
-                can see the bars change instead of having the chart suddenly update.
+                Hovering over a bar highlights it and displays the exact
+                population count. Rounded buttons allow users to select
+                different years, while transitions make changes easier
+                to follow.
             </p>
         </section>
 
@@ -82,62 +57,36 @@
             <h2>Discovery</h2>
 
             <p>
-                The main goal of my visualization was to show how the population of
-                each continent has changed over time. By selecting different years,
-                users can compare population sizes and see how much each continent
-                has grown throughout the decades.
+                Asia consistently has the largest population, while Africa
+                has experienced significant growth. Comparing 1950 and 2023
+                also shows how population growth differs across continents.
             </p>
 
-            <p>
-                One thing that stood out to me was how much larger Asia's population
-                is compared to the other continents. Asia has consistently had the
-                largest population, while Africa has also experienced a significant
-                amount of growth over the years.
-            </p>
+            <div class="discovery-images">
+                <div>
+                    <h4>1950</h4>
+                    <img src="finalgraph-1950.png"
+                         alt="Population by continent in 1950"
+                         class="documentation-image">
+                </div>
 
-            <p>
-                I also found it interesting to see how the populations of Europe and
-                North America compare to the faster-growing continents. Overall, I
-                think this visualization is a simple way to understand global
-                population trends. It allows users to explore the data and makes
-                it easier to see how population growth is different across continents.
-            </p>
-
-        <div class="discovery-images">
-
-            <div>
-                <h4>1950</h4>
-                <img
-                    src="finalgraph-1950.png"
-                    alt="Population by continent in 1950"
-                    class="documentation-image">
+                <div>
+                    <h4>2023</h4>
+                    <img src="finalgraph-2023.png"
+                         alt="Population by continent in 2023"
+                         class="documentation-image">
+                </div>
             </div>
-
-            <div>
-                <h4>2023</h4>
-                <img
-                    src="finalgraph-2023.png"
-                    alt="Population by continent in 2023"
-                    class="documentation-image">
-            </div>
-
-        </div>
         </section>
 
-    <section>
-        <h2>Video Demonstration</h2>
+        <section>
+            <h2>Video Demonstration</h2>
 
-        <p>
-            This video demonstrates how to interact with the
-            population visualization and explore population
-            changes across different years.
-        </p>
+            <video controls class="demo-video">
+                <source src="demo.mp4" type="video/mp4">
+            </video>
+        </section>
 
-    <video controls class="demo-video">
-        <source src="demo.mp4" type="video/mp4">
-        Your browser does not support video playback.
-    </video>
-    </section>
     </main>
 </body>
 </html>
